@@ -1,0 +1,1 @@
+function t(n,o){(window.history.state?.navigationId??1)>1?window.history.back():n.navigate(o)}export{t};

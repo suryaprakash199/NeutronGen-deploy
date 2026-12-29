@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="NEK - Neutron Energy Kenya">
+  <title>NEK</title>
+  <rect width="200" height="200" rx="44" fill="#ffffff"/>
+  <g fill="#E8160C" transform="translate(9 10) scale(0.9)">
+    <path d="M133 18.4 A88 88 0 1 0 154.2 169.3 L157.9 159.6 A78 78 0 1 1 139.6 28.6 Z"/>
+    <path d="M42 80 C44 50 98 28 162 37 C124 48 89 65 62 78 C53 82 43 87 42 80 Z"/>
+    <path d="M60 140 V90 H75 L92 118 V90 H106 V140 H91 L74 112 V140 Z"/>
+    <path d="M112 90 H147 V102 H126 V109.5 H144 V121 H126 V128 H147 V140 H112 Z"/>
+    <path d="M153 90 H167.5 V109 L182 90 H198 L179.5 113.5 L199.5 140 H183 L167.5 118.5 V140 H153 Z"/>
+  </g>
+</svg>
